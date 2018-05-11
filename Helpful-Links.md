@@ -1,0 +1,17 @@
+## Yelp Dataset:
+Download: https://www.yelp.com/dataset/download
+
+Documentation: https://www.yelp.com/dataset/documentation/json
+
+## Neo4j:
+Download Server 3.3.5 Community: https://neo4j.com/download/other-releases/#releases
+
+Documentation: https://neo4j.com/docs/
+
+## Mongodb:
+Download Server 3.6.4. Community: https://www.mongodb.com/download-center#community
+
+Documentation: https://docs.mongodb.com/
+
+## MongoDB Connector / Neo4j Doc Manager:
+https://neo4j.com/developer/mongodb/
