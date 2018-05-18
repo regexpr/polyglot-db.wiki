@@ -20,3 +20,5 @@ Documentation: https://docs.mongodb.com/
 
 ## MongoDB Connector / Neo4j Doc Manager:
 https://neo4j.com/developer/mongodb/
+
+**May work with: Python 3.6.5, Mongo-Connector 2.5.1, Neo4j-Doc-Manager 0.1.2, Py2Neo 2.0.7**
