@@ -22,3 +22,6 @@ Documentation: https://docs.mongodb.com/
 https://neo4j.com/developer/mongodb/
 
 **May work with: Python 3.6.5, Mongo-Connector 2.5.1, Neo4j-Doc-Manager 0.1.2, Py2Neo 2.0.7**
+
+## Neo4j loading yelp dataset with apoc
+https://gist.github.com/tomasonjo/52d231a7e18c1a24aaa18e81764bda44
