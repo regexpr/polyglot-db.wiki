@@ -28,3 +28,6 @@ https://gist.github.com/tomasonjo/52d231a7e18c1a24aaa18e81764bda44
 
 ## Neo4j listener GraphAware
 https://github.com/graphaware/neo4j-framework/tree/master/runtime
+
+## Neo4j Java Environment Setup
+https://www.tutorialspoint.com/neo4j/neo4j_java_environment_setup.htm
