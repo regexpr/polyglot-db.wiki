@@ -2,8 +2,8 @@
 
 db.review.aggregate([{$match: 
    {$and:[
-      {"user_id":"nOTl4aPC4tKHK35T3bNauQ"},
-      {"stars": {$gt: 4}}
+      {"user_id":"<user_id>"},
+      {"stars": {$gt: <stars>}}
    ]}
 },
    {$lookup:{
