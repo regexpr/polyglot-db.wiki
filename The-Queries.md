@@ -3,7 +3,7 @@
 db.review.aggregate([{$match: 
    {$and:[
       {"user_id":"<user_id>"},
-      {"stars": {$gt: <stars>}}
+      {"stars": {$gt: "<stars>"}}
    ]}
 },
    {$lookup:{
